@@ -88,9 +88,12 @@
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=enhariharan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=enhariharan&theme=tokyonight" height="150" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enhariharan&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=enhariharan&theme=tokyonight" height="150" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=enhariharan&theme=tokyonight&hide_border=true" height="150" />
 </p>
 
 <p align="center">
